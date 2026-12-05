@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "candidate": "192",
+  "candidate": "193",
   "channel": "stable",
-  "versionCode": 192,
-  "versionName": "1.1.138",
-  "notes": "Update build.gradle.kts",
-  "apkUrl": "https://github.com/elevatoranime-ship-it/ritmave-stable/releases/download/stable-192/ritmave-stable.apk",
-  "sha256": "ba5b9c5039bb9b4fff28e971fbcaa5decd5fb064bab482453b288d68f591e48c"
+  "versionCode": 193,
+  "versionName": "1.1.139",
+  "notes": "Скрыть повтор онбординга в Stable  - Показывать кнопку «Переиграть онбординг» только в Preview; в Stable оставить остальные настройки без изменений. - Обновить справку диагностики: явно отметить, что кнопка доступна только в Preview. - Подготовить план добавления VK и VK Музыки как отдельных источников активности под общей группой. - Синхронизировать отображаемые метки версии и заголовок диагностического отчёта с новыми метаданными сборки. - Обновить метаданные версии приложения для исправления Stable. - Проверить сценарии настроек для обоих каналов и выполнить доступные тесты; Stable автоматически не публиковать.",
+  "apkUrl": "https://github.com/elevatoranime-ship-it/ritmave-stable/releases/download/stable-193/ritmave-stable.apk",
+  "sha256": "97edb7bc17ed7b702b623bbab5b17d2d1fc8b67f5c1d0ac6987104285068f5f9"
 }
